@@ -1,0 +1,7 @@
+{
+  "name": "Azure Publisher",
+  "description": "A modern, responsive marketing website for a self-publishing book services company featuring a voice-enabled digital assistant.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

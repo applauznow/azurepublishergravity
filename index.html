@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Azure Publisher provides expert self-publishing services including editing, cover design, and marketing. Bring your book to life while keeping your royalties.">
+    <meta property="og:title" content="Azure Publisher | Professional Self-Publishing Services">
+    <meta property="og:description" content="Expert editing, design, and distribution for independent authors.">
+    <meta property="og:image" content="https://picsum.photos/1200/630">
+    <title>Azure Publisher | Bring Your Book to Life</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Import Map for GenAI SDK -->
+    <script type="importmap">
+        {
+          "imports": {
+            "@google/generative-ai": "https://esm.run/@google/generative-ai"
+          }
+        }
+    </script>
+    <script type="module" src="script.js"></script>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Azure Publisher</a>
+            <button class="mobile-nav-toggle" id="mobile-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+            <nav class="nav-links" id="nav-menu">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#genres">Genres</a></li>
+                    <li><a href="#process">Process</a></li>
+                    <li><a href="#order" class="nav-highlight">Order Outline</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                    <li><a href="#contact" class="nav-cta">Start Project</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <h1>Bring Your Book to Life With Expert Publishing Support</h1>
+                    <p class="hero-subhead">Azure helps authors self-publish professionally while keeping creative control and 100% of their royalties.</p>
+                    <div class="hero-buttons">
+                        <a href="#contact" class="btn btn-primary">Start Your Journey</a>
+                        <a href="#services" class="btn btn-secondary">View Services</a>
+                    </div>
+                </div>
+                <div class="hero-image-wrapper">
+                    <img src="https://picsum.photos/600/700" alt="Author holding a printed book" class="hero-img">
+                    <div class="hero-badge">
+                        <span class="badge-number">100%</span>
+                        <span class="badge-text">Royalties Kept</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="overline">What We Do</span>
+                    <h2>Comprehensive Publishing Services</h2>
+                    <p>End-to-end professional support for independent authors.</p>
+                </div>
+                <div class="cards-grid">
+                    <!-- Card 1 -->
+                    <div class="card service-card">
+                        <div class="icon-wrapper">✏️</div>
+                        <h3>Editing & Proofreading</h3>
+                        <p>From developmental editing to final proofreading, ensure your manuscript is polished and error-free.</p>
+                    </div>
+                    <!-- Card 2 -->
+                    <div class="card service-card">
+                        <div class="icon-wrapper">🎨</div>
+                        <h3>Cover Design</h3>
+                        <p>Eye-catching, custom book covers designed by professional artists to stand out on the shelf.</p>
+                    </div>
+                    <!-- Card 3 -->
+                    <div class="card service-card">
+                        <div class="icon-wrapper">📖</div>
+                        <h3>Interior Formatting</h3>
+                        <p>Professional typesetting for print and digital formats, ensuring a comfortable reading experience.</p>
+                    </div>
+                    <!-- Card 4 -->
+                    <div class="card service-card">
+                        <div class="icon-wrapper">🖌️</div>
+                        <h3>Illustration</h3>
+                        <p>Custom artwork for children's books, fantasy maps, and spot illustrations.</p>
+                    </div>
+                    <!-- Card 5 -->
+                    <div class="card service-card">
+                        <div class="icon-wrapper">🎧</div>
+                        <h3>Audiobook Production</h3>
+                        <p>Full-service casting, recording, and mastering to bring your story to listeners' ears.</p>
+                    </div>
+                    <!-- Card 6 -->
+                    <div class="card service-card">
+                        <div class="icon-wrapper">🚀</div>
+                        <h3>Marketing & Distribution</h3>
+                        <p>Global distribution setup and tailored marketing strategies to reach your target audience.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Genres Section -->
+        <section id="genres" class="genres section-padding bg-alt">
+            <div class="container">
+                <div class="section-header">
+                    <span class="overline">Our Expertise</span>
+                    <h2>Genres We Love</h2>
+                    <p>Each genre receives tailored design and marketing guidance.</p>
+                </div>
+                <div class="genres-grid">
+                    <div class="genre-item">Fiction</div>
+                    <div class="genre-item">Non-Fiction</div>
+                    <div class="genre-item">Memoir</div>
+                    <div class="genre-item">Children’s Books</div>
+                    <div class="genre-item">Business / How-To</div>
+                    <div class="genre-item">Spiritual</div>
+                    <div class="genre-item">Cookbooks</div>
+                    <div class="genre-item">Art & Photography</div>
+                    <div class="genre-item">Poetry</div>
+                    <div class="genre-item">Special Projects</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Order Outline Section (New) -->
+        <section id="order" class="order-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="overline">Create Your Outline</span>
+                    <h2>Order Your Book Outline</h2>
+                    <p>Select your genre and provide details to receive a comprehensive book outline tailored to your vision.</p>
+                </div>
+
+                <div class="order-wrapper">
+                    <!-- Genre Selection Toggle -->
+                    <div class="genre-toggle-container">
+                        <label for="order-genre-select">Select Genre:</label>
+                        <select id="order-genre-select" class="genre-select">
+                            <option value="ya_lit">Young Adult & Literary Fiction</option>
+                            <option value="horror_thriller">Horror, Mystery, Thriller & Suspense</option>
+                            <option value="scifi">Science Fiction (Sci-Fi)</option>
+                            <option value="fantasy">Fantasy & Adventure</option>
+                            <option value="romance_historical">Romance & Historical</option>
+                            <option value="poetry">Poetry</option>
+                        </select>
+                    </div>
+                    
+                    <div class="price-display">
+                        <span>Estimated Deposit: </span>
+                        <strong id="dynamic-price">$0.00</strong>
+                    </div>
+
+                    <form id="orderOutlineForm" class="order-form">
+                        <!-- Dynamic content will be injected here by script.js -->
+                        <div id="dynamic-form-fields"></div>
+                        
+                        <div class="form-actions">
+                            <button type="submit" class="btn btn-primary btn-block">Complete Order</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Process Section -->
+        <section id="process" class="process section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="overline">The Journey</span>
+                    <h2>How It Works</h2>
+                    <p>Your path from manuscript to published author.</p>
+                </div>
+                <div class="process-timeline">
+                    <div class="process-step">
+                        <div class="step-number">01</div>
+                        <div class="step-content">
+                            <h3>Discovery Call</h3>
+                            <p>We discuss your goals, timeline, and budget to create a custom plan.</p>
+                        </div>
+                    </div>
+                    <div class="process-step">
+                        <div class="step-number">02</div>
+                        <div class="step-content">
+                            <h3>Editorial & Design</h3>
+                            <p>Your book undergoes professional editing, cover design, and interior layout.</p>
+                        </div>
+                    </div>
+                    <div class="process-step">
+                        <div class="step-number">03</div>
+                        <div class="step-content">
+                            <h3>Production</h3>
+                            <p>We handle the technical details of print setup, eBook conversion, and distribution.</p>
+                        </div>
+                    </div>
+                    <div class="process-step">
+                        <div class="step-number">04</div>
+                        <div class="step-content">
+                            <h3>Launch</h3>
+                            <p>Your book goes live globally with our marketing support and guidance.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="testimonials section-padding bg-alt">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Author Success Stories</h2>
+                </div>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card">
+                        <div class="quote-icon">“</div>
+                        <p>Azure Publisher made the daunting process of self-publishing feel effortless. The cover design exceeded my wildest expectations!</p>
+                        <div class="author">
+                            <div class="author-info">
+                                <strong>Lena Moore</strong>
+                                <span>Memoir Author</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="quote-icon">“</div>
+                        <p>Professional, timely, and supportive. The editing team really helped tighten my plot without changing my voice.</p>
+                        <div class="author">
+                            <div class="author-info">
+                                <strong>David Chen</strong>
+                                <span>Sci-Fi Novelist</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="quote-icon">“</div>
+                        <p>I sold over 1,000 copies in my first month thanks to their marketing roadmap. Highly recommended.</p>
+                        <div class="author">
+                            <div class="author-info">
+                                <strong>Sarah Jenkins</strong>
+                                <span>Business Coach</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section id="faq" class="faq section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Frequently Asked Questions</h2>
+                </div>
+                <div class="faq-container">
+                    <div class="faq-item">
+                        <button class="faq-question">Do I keep my rights and royalties? <span class="toggle-icon"></span></button>
+                        <div class="faq-answer">
+                            <div class="answer-content">
+                                <p>Absolutely. You retain 100% of your rights and 100% of your net royalties. We are a service provider, not a traditional publisher.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">How long does the publishing process take? <span class="toggle-icon"></span></button>
+                        <div class="faq-answer">
+                            <div class="answer-content">
+                                <p>Timelines vary based on services needed. A full package (editing to launch) typically takes 3–6 months, while cover design alone might take 2–3 weeks.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">Can you help if my book is only partially written? <span class="toggle-icon"></span></button>
+                        <div class="faq-answer">
+                            <div class="answer-content">
+                                <p>Yes! We offer book coaching and developmental editing to help you finish your manuscript.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">Do you handle children’s picture books? <span class="toggle-icon"></span></button>
+                        <div class="faq-answer">
+                            <div class="answer-content">
+                                <p>Yes, we have a network of talented illustrators and designers specifically for children's books.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">Do you offer marketing support? <span class="toggle-icon"></span></button>
+                        <div class="faq-answer">
+                            <div class="answer-content">
+                                <p>Yes, we provide launch strategies, Amazon optimization, and social media guidance.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section-padding bg-dark text-white">
+            <div class="container contact-container">
+                <div class="contact-text">
+                    <span class="overline text-accent">Get Started</span>
+                    <h2 class="text-white">Start Your Project</h2>
+                    <p class="text-gray">Tell us about your book. We'll build a custom plan that fits your goals and budget.</p>
+                </div>
+                
+                <form id="contactForm" class="contact-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Name *</label>
+                            <input type="text" id="name" name="name" required placeholder="Jane Doe">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required placeholder="jane@example.com">
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="phone">Phone (Optional)</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                        <div class="form-group">
+                            <label for="book-status">Book Status</label>
+                            <div class="select-wrapper">
+                                <select id="book-status" name="bookStatus">
+                                    <option value="idea">Idea only</option>
+                                    <option value="draft">First draft</option>
+                                    <option value="completed">Completed manuscript</option>
+                                    <option value="published">Previously published book</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="genre-select">Genre</label>
+                            <div class="select-wrapper">
+                                <select id="genre-select" name="genre">
+                                    <option value="fiction">Fiction</option>
+                                    <option value="non-fiction">Non-Fiction</option>
+                                    <option value="memoir">Memoir</option>
+                                    <option value="children">Children's Book</option>
+                                    <option value="business">Business / Self-Help</option>
+                                    <option value="poetry">Poetry</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="word-count">Approximate Word Count</label>
+                            <input type="text" id="word-count" name="wordCount" placeholder="e.g. 50,000">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Services Needed</label>
+                        <div class="checkbox-group">
+                            <label class="checkbox-label"><input type="checkbox" name="services" value="Editing"> <span>Editing</span></label>
+                            <label class="checkbox-label"><input type="checkbox" name="services" value="Design"> <span>Design</span></label>
+                            <label class="checkbox-label"><input type="checkbox" name="services" value="Illustration"> <span>Illustration</span></label>
+                            <label class="checkbox-label"><input type="checkbox" name="services" value="Printing"> <span>Printing</span></label>
+                            <label class="checkbox-label"><input type="checkbox" name="services" value="Ebook"> <span>eBook</span></label>
+                            <label class="checkbox-label"><input type="checkbox" name="services" value="Audiobook"> <span>Audiobook</span></label>
+                            <label class="checkbox-label"><input type="checkbox" name="services" value="Marketing"> <span>Marketing</span></label>
+                            <label class="checkbox-label"><input type="checkbox" name="services" value="NotSure"> <span>Not Sure</span></label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Project Description</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Tell us a bit about your book..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-block">Submit Inquiry</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-left">
+                <a href="#" class="logo footer-logo">Azure Publisher</a>
+                <p>Professional guidance for independent voices.</p>
+            </div>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <!-- Admin Link -->
+                <a href="#" id="admin-login-link" style="opacity: 0.3; font-size: 0.8rem;">Admin Login</a>
+            </div>
+        </div>
+        <div class="container copyright">
+            <p>&copy; <span id="year"></span> Azure Publisher. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Digital Assistant -->
+    <div id="azure-assistant" class="assistant-wrapper">
+        <!-- Chat Window -->
+        <div id="chat-window" class="chat-window hidden" aria-hidden="true">
+            <div class="chat-header">
+                <div class="chat-title">
+                    <span>✨ Azure Assistant</span>
+                </div>
+                <div class="chat-controls">
+                    <button id="mute-toggle" class="icon-btn" aria-label="Toggle voice output">
+                        🔊
+                    </button>
+                    <button id="close-chat" class="icon-btn" aria-label="Close chat">
+                        ✕
+                    </button>
+                </div>
+            </div>
+            <div id="chat-messages" class="chat-messages">
+                <!-- Messages will appear here -->
+                <div class="message bot-message">
+                    Hi! I’m Azure’s AI assistant. I can answer questions about our services or help you fill out the project form. How can I help?
+                </div>
+            </div>
+            <div class="chat-input-area">
+                <input type="text" id="chat-input" placeholder="Type a question..." aria-label="Type your message">
+                <button id="mic-btn" class="icon-btn" aria-label="Start voice input">
+                    🎙️
+                </button>
+                <button id="send-btn" class="icon-btn" aria-label="Send message">
+                    ➤
+                </button>
+            </div>
+            <div id="voice-status" class="voice-status hidden">Listening...</div>
+        </div>
+
+        <!-- Floating Toggle Button -->
+        <button id="assistant-toggle" class="assistant-toggle" aria-label="Open digital assistant">
+            💬
+        </button>
+    </div>
+
+    <!-- Admin Dashboard Modal -->
+    <div id="admin-dashboard" class="admin-dashboard hidden">
+        <div class="admin-content">
+            <div class="admin-header">
+                <h3>Admin Dashboard</h3>
+                <button id="close-admin" class="btn-text">Close</button>
+            </div>
+            <div class="admin-body">
+                <p>Configure Genre Default Values & Pricing</p>
+                <div class="admin-controls">
+                    <label>Select Genre to Edit:</label>
+                    <select id="admin-genre-select">
+                        <option value="ya_lit">Young Adult & Literary Fiction</option>
+                        <option value="horror_thriller">Horror, Mystery, Thriller & Suspense</option>
+                        <option value="scifi">Science Fiction (Sci-Fi)</option>
+                        <option value="fantasy">Fantasy & Adventure</option>
+                        <option value="romance_historical">Romance & Historical</option>
+                        <option value="poetry">Poetry</option>
+                    </select>
+                </div>
+                <div id="admin-form-area">
+                    <!-- Dynamic Admin Inputs -->
+                </div>
+                <div class="admin-actions">
+                    <button id="save-config-btn" class="btn btn-primary">Save Changes</button>
+                    <button id="reset-config-btn" class="btn btn-secondary">Reset Defaults</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
