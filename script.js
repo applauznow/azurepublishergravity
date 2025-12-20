@@ -1,4 +1,4 @@
-import { GoogleGenerativeAI } from "@google/generative-ai";
+import { GoogleGenAI } from "@google/generative-ai";
 
 // --- 1. Configuration & Data ---
 
@@ -29,22 +29,13 @@ const CONFIG = {
     //      return null; 
     //  },
 
+// Then update your CONFIG block to use the injected key:
+const CONFIG = {
     get apiKey() {
-        if (MANUAL_ENV.API_KEY) return MANUAL_ENV.API_KEY;
-        if (typeof localStorage !== 'undefined' && localStorage.getItem('azure_api_key')) return localStorage.getItem('azure_api_key');
-
-        // Try multiple env sources that Vite might replace
-        try {
-            const v1 = process.env.GEMINI_API_KEY;
-            const v2 = process.env.API_KEY;
-            const v3 = import.meta.env ? import.meta.env.VITE_GEMINI_API_KEY : null;
-
-            const key = (v1 && v1 !== 'undefined') ? v1 : ((v2 && v2 !== 'undefined') ? v2 : v3);
-            if (key && key !== 'null') return key;
-        } catch (e) { }
-
-        return null;
-    },
+        // This looks for the key injected by Vite during the build
+        return process.env.GEMINI_API_KEY || localStorage.getItem('azure_api_key') || null;
+    }
+};
 
     get adminPassword() {
         if (MANUAL_ENV.ADMIN_PASSWORD) return MANUAL_ENV.ADMIN_PASSWORD;
